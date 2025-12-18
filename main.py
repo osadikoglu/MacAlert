@@ -34,9 +34,8 @@ while True:
     dakika_cinsinden = int(beklenecek_saniye / 60)
     print(f">> Bir sonraki saat başı için {dakika_cinsinden} dakika bekleniyor...")
 
-    # --- TEST ETMEK İÇİN İPUCU ---
-    # Eğer 50 dakika beklemek istemiyorsan, aşağıdaki satırın başındaki
-    # diyez (#) işaretini kaldırıp kodu çalıştır.
+    # --- TEST ---
+
     #time.sleep(5) # Test için: Sadece 5 saniye bekle
 
     # Gerçek Mod:
